@@ -26,7 +26,7 @@ class Human
   // private variables can only be accessed by other classes using methods created in the same class.
 }
 
-public class encapsulation
+public class Encapsulation
 {
   public static void main(String[] args)
   {

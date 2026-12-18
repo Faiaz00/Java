@@ -1,4 +1,4 @@
-public class array
+public class ArrayBasics
 {
   public static void main(String[] args)
   {

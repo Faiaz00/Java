@@ -31,7 +31,7 @@ class Calculator
 }
 
 
-public class method 
+public class Methods 
 {
   public static void main(String[] args) 
   {

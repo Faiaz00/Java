@@ -11,7 +11,7 @@ class Calculator
 }
 
 
-public class object 
+public class ClassesAndObjects 
 {
   public static void main(String[] args) 
   {

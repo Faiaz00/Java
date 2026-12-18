@@ -1,4 +1,4 @@
-class mobile
+class Mobile
 {
   String brand;
   int price;
@@ -19,7 +19,7 @@ class mobile
     System.out.println(brand + " : " + price + " : " + model + " : " + type);
   }
 
-  public static void show1(mobile obj) // static method - uses only static variables not instance variables.
+  public static void show1(Mobile obj) // static method - uses only static variables not instance variables.
   {
     System.out.println(obj.brand + " : " + obj.price + " : " + obj.model + " : " + type);
     // That is how you use instance variables INDIRECTLY in static method.
@@ -27,17 +27,17 @@ class mobile
 }
 
 
-public class Static
+public class StaticMembers
 {
 public static void main(String[] args)
 {
-  mobile obj1 = new mobile();
+  Mobile obj1 = new Mobile();
   obj1.brand = "Iphone";
   obj1.price = 1400;
   obj1.model = "14 Pro";
-  mobile.type = "Smartphone"; // Defining once is enough to be shared by all the objects in the entire class
+  Mobile.type = "Smartphone"; // Defining once is enough to be shared by all the objects in the entire class
 
-  mobile obj2 = new mobile();
+  Mobile obj2 = new Mobile();
   obj2.brand = "Samsung";
   obj2.price = 1500;
   obj2.model = "S25";
@@ -45,8 +45,8 @@ public static void main(String[] args)
   obj1.show();
   obj2.show();
 
-  mobile.show1(obj1);
-  mobile.show1(obj2);
+  Mobile.show1(obj1);
+  Mobile.show1(obj2);
 
 }
 
