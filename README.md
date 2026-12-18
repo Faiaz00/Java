@@ -5,7 +5,7 @@
 **Core Java, from primitive types to object-oriented design, as small runnable programs with explanations in the comments.**
 
 ![Java](https://img.shields.io/badge/Java%2021-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Compile](https://github.com/Faiaz00/java/actions/workflows/build.yml/badge.svg)
+![Compile](https://github.com/Faiaz00/Java/actions/workflows/build.yml/badge.svg)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 </div>
@@ -33,7 +33,7 @@ This repository is my learning log for Java. Each file is a self-contained progr
 Requires JDK 17 or newer (CI uses JDK 21). Each file is a standalone program, so run it directly with the single-file source launcher:
 
 ```bash
-git clone https://github.com/Faiaz00/java.git
+git clone https://github.com/Faiaz00/Java.git
 cd java
 java 06-oop/Encapsulation.java
 java projects/BMICalculator.java
